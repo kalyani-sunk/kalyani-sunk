@@ -167,7 +167,7 @@ An NLP solution using BERT and Hugging Face Transformers to classify customer fe
 
 You can view my latest resume here:
 
-[📄 View My Resume](RESUME-LINK-COMING-SOON)
+[📄 View My Resume](https://github.com/kalyani-sunk/Resume/blob/main/Kalyani_AI%20Engineer.pdf)
 
 ---
 
